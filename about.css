@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 15px 50px;
+    border-bottom: 1px solid #eee;
+}
+
+.left,
+.right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+header a {
+    text-decoration: none;
+    color: #222;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.center img {
+    height: 80px;
+    display: block;
+}
+
+.icon-link i {
+    font-size: 18px;
+    color: #333;
+}
+
+.hero-banner {
+    background-image: url('./about\ banner.png');
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+}
+
+.hero-banner h1 {
+    color: #fff;
+    font-size: 36px;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+.content-section {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 20px;
+    min-height: 40vh;
+}
+
+.content-section h2 {
+    color: #8b2a3d;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+.content-section p {
+    color: #444;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 600px;
+}
+
+.notice-box {
+    background-color: #fff4e6;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.notice-box p {
+    color: #d35400;
+    margin-bottom: 0;
+    max-width: 100%;
+}
+
+
+footer {
+    background: #2a3b4c;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.footer-col h4 {
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.footer-col a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.footer-col a:hover {
+    color: #fff;
+}
+
+.footer-col p {
+    margin-bottom: 8px;
+    color: #ccc;
+    font-size: 13px;
+}
+
+/* Footer Email Input */
+.subscribe-box {
+    display: flex;
+}
+
+.subscribe-box input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    background: transparent;
+    color: #fff;
+    outline: none;
+}
+
+.subscribe-box button {
+    padding: 8px 15px;
+    background: transparent;
+    color: #fff;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}

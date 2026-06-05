@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 15px 50px; 
+    border-bottom: 1px solid #eee;
+}
+
+.left, .right { 
+    display: flex; 
+    gap: 20px; 
+    align-items: center; 
+}
+
+header a { 
+    text-decoration: none; 
+    color: #222; 
+    font-size: 13px; 
+    font-weight: bold; 
+}
+
+.center img { 
+    height: 80px; 
+    display: block; 
+}
+
+.icon-link i { 
+    font-size: 18px; 
+    color: #333; 
+}
+
+.contact-container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 20px;
+    min-height: 60vh;
+}
+
+.contact-header {
+    margin-bottom: 40px;
+}
+
+.contact-header h2 {
+    font-size: 26px;
+    color: #6a2c3f; 
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.contact-header p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.form-wrapper {
+    background-color: #dfd7c8; 
+    padding: 40px;
+    max-width: 600px;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.input-group input, 
+.input-group select, 
+.input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777;
+    background-color: transparent;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+}
+
+.input-group textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.btn-send {
+    background-color: #2a3b4c;
+    color: #fff;
+    border: none;
+    padding: 12px 40px;
+    font-size: 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+
+footer {
+    background: #2a3b4c;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+.footer-col h4 { margin-bottom: 15px; font-size: 13px; }
+.footer-col a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+
+
+.footer-col a:hover { color: #fff; }
+.footer-col p { margin-bottom: 8px; color: #ccc; font-size: 13px; }
+
+/* Footer Email Input */
+.subscribe-box { display: flex; }
+.subscribe-box input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    background: transparent;
+    color: #fff;
+    outline: none;
+}
+.subscribe-box button {
+    padding: 8px 15px;
+    background: transparent;
+    color: #fff;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}

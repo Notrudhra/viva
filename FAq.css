@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 15px 50px; 
+    border-bottom: 1px solid #eee;
+}
+
+.left, .right { 
+    display: flex; 
+    gap: 20px; 
+    align-items: center; 
+}
+
+header a { 
+    text-decoration: none; 
+    color: #222; 
+    font-size: 13px; 
+    font-weight: bold; 
+}
+
+.center img { 
+    height: 80px; 
+    display: block; 
+}
+
+.icon-link i { 
+    font-size: 18px; 
+    color: #333; 
+}
+
+.faq-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    min-height: 50vh;
+}
+
+.faq-header {
+    margin-bottom: 40px;
+}
+
+.faq-header h2 {
+    font-size: 28px;
+    color: #1e3d59;
+    margin-bottom: 5px;
+}
+
+.faq-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+.section-title {
+    font-size: 20px;
+    color: #2a6f65; 
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+    margin-bottom: 30px;
+}
+
+.faq-grid {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 30px; 
+}
+
+.faq-box {
+    width: 47%; 
+    background-color: #fdfdfd;
+    border: 1px solid #ddd; 
+    border-radius: 6px;
+    padding: 25px; 
+}
+
+.faq-box h4 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: normal; 
+}
+
+.faq-box p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.6;
+}
+
+
+footer {
+    background: #2a3b4c;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+.footer-col h4 { margin-bottom: 15px; font-size: 13px; }
+.footer-col a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+
+
+.footer-col a:hover { color: #fff; }
+.footer-col p { margin-bottom: 8px; color: #ccc; font-size: 13px; }
+
+/* Footer Email Input */
+.subscribe-box { display: flex; }
+.subscribe-box input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    background: transparent;
+    color: #fff;
+    outline: none;
+}
+.subscribe-box button {
+    padding: 8px 15px;
+    background: transparent;
+    color: #fff;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
